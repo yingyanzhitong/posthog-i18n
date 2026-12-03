@@ -147,3 +147,21 @@ The diff region usually names the cause: a strip at the bottom is a height race,
 Some "flakes" are a stale or wrong baseline. Compare the variant with the git history of `frontend/snapshots.yml` before you change the story.
 
 > Sync note: This file is also copied to posthog/posthog/.claude/commands/conventions.md for Claude Code. When updating this file, please also update the copy there.
+
+#### 中英文界面
+
+此分支的管理平台、产品模块与 Toolbar 共用 `frontend/src/lib/utils/i18n/runtime.ts`。默认读取浏览器的首选语言（通常跟随系统）；`zh` 及其地区变体使用简体中文，其余语言使用英文。用户可在个人设置的 Language 中选择系统语言、简体中文或 English，选择保存在当前站点的浏览器存储中，刷新后生效。平台和嵌入式 Toolbar 分属不同站点时，各自遵循其站点的语言偏好。
+
+构建阶段通过 `frontend/plugins/i18n.mjs` 提取并转换静态界面文案，原始英文保留在源码中。Vite 与 esbuild 使用同一规则，中文随所属模块打包，Toolbar 不加载整个产品词库。`en.json` 是提取结果，`zh-CN.json` 是中文词库，`references.json` 记录源位置，`zh-CN.overrides.json` 保存人工校订的英文到中文映射。新增或调整文案后运行：
+
+```sh
+pnpm --filter=@posthog/frontend i18n:extract
+# 补齐 zh-CN.json 中新增的消息，再应用人工校订
+pnpm --filter=@posthog/frontend i18n:reviewed
+pnpm --filter=@posthog/frontend i18n:check
+pnpm --filter=@posthog/frontend i18n:test
+```
+
+富文本和动态值通过 `{{0}}` 占位符保留。中文缺失、为空或占位符不一致时回退英文。事件名、CSS 选择器、接口参数、代码示例、用户输入和后端返回的数据不应翻译；可用 `translate="no"` 标记需要原样显示的 JSX。自动提取能识别 JSX、界面属性和常用通知调用；间接计算的文案需增加明确的 UI 标签字段或显式调用 `localize(英文, 中文, 参数)`，并补充对应测试。不要将业务值通过翻译函数后再用于筛选、路由、接口或埋点。
+
+本次中文词库以本地离线翻译为初稿，导航、语言设置、行为配置和圈选流程已人工校订。词库覆盖率仅表示已提取消息的翻译完整度，不表示所有动态文本、外部服务内容或所有页面都经过人工校对。上线前应由各模块维护者复核领域术语和长段说明。

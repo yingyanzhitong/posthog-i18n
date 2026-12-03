@@ -220,6 +220,7 @@ import { ChangePassword, ChangePasswordTitle } from './user/ChangePassword'
 import { ConnectedApps } from './user/ConnectedApps'
 import { CustomizationIRL } from './user/CustomizationIRL'
 import { HedgehogModeSettings } from './user/HedgehogModeSettings'
+import { LanguageSettings } from './user/LanguageSettings'
 import { LoginSessions } from './user/LoginSessions'
 import { OptOutCapture } from './user/OptOutCapture'
 import { PasskeySettings } from './user/PasskeySettings'
@@ -2896,6 +2897,14 @@ export const SETTINGS_MAP: SettingSection[] = [
                 title: 'Theme',
                 component: <ThemeSwitcher onlyLabel />,
                 keywords: ['dark mode', 'light mode', 'appearance', 'color scheme'],
+            },
+            {
+                id: 'language',
+                title: 'Language',
+                description:
+                    'Follow your system language, or choose Chinese or English. Other languages fall back to English. Applies to this browser. Changing the language reloads the page.',
+                component: <LanguageSettings />,
+                keywords: ['language', 'locale', 'Chinese', 'English'],
             },
             {
                 id: 'optout',

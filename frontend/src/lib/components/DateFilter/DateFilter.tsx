@@ -21,6 +21,7 @@ import { LemonCalendarRange } from 'lib/lemon-ui/LemonCalendarRange/LemonCalenda
 import { ScrollableShadows } from 'lib/lemon-ui/ScrollableShadows/ScrollableShadows'
 import { Tooltip } from 'lib/lemon-ui/Tooltip'
 import { CUSTOM_OPTION_KEY, dateFilterToText, dateMapping } from 'lib/utils/dateFilters'
+import { localizeDateLabel } from 'lib/utils/dateLabels'
 import { formatResolvedDateRange } from 'lib/utils/datetime'
 import { uuid } from 'lib/utils/dom'
 import { teamLogic } from 'scenes/teamLogic'
@@ -358,7 +359,7 @@ export const DateFilter = forwardRef<HTMLButtonElement, RawDateFilterProps>(func
                                     size={optionsSize}
                                     fullWidth
                                 >
-                                    {key === CUSTOM_OPTION_KEY ? NO_OVERRIDE_RANGE_PLACEHOLDER : key}
+                                    {key === CUSTOM_OPTION_KEY ? NO_OVERRIDE_RANGE_PLACEHOLDER : localizeDateLabel(key)}
                                 </LemonButton>
                             </Tooltip>
                         )
@@ -536,7 +537,7 @@ export const DateFilter = forwardRef<HTMLButtonElement, RawDateFilterProps>(func
                     tooltip={formatResolvedDateRange(resolvedDateRange)}
                 >
                     <IconCalendar />
-                    <span className={clsx('text-nowrap', className)}>{label}</span>
+                    <span className={clsx('text-nowrap', className)}>{localizeDateLabel(label)}</span>
                     <SelectTriggerIcon />
                 </Button>
             ) : (
@@ -552,7 +553,7 @@ export const DateFilter = forwardRef<HTMLButtonElement, RawDateFilterProps>(func
                     fullWidth={fullWidth}
                     tooltip={formatResolvedDateRange(resolvedDateRange)}
                 >
-                    <span className={clsx('text-nowrap', className)}>{label}</span>
+                    <span className={clsx('text-nowrap', className)}>{localizeDateLabel(label)}</span>
                 </LemonButton>
             )}
         </Popover>

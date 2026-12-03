@@ -330,6 +330,7 @@ export type SettingId =
     | 'task-agent-new-task-defaults'
     | 'task-agent-project-default'
     | 'theme'
+    | 'language'
     | 'tracing-distinct-id-attribute-keys'
     | 'tracing-retention'
     | 'tracing-session-id-attribute-keys'

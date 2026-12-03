@@ -1,3 +1,5 @@
+import 'dayjs/locale/zh-cn'
+
 // oxlint-disable-next-line no-restricted-imports
 import dayjs, {
     Dayjs as DayjsOriginal,
@@ -17,6 +19,8 @@ import timezone from 'dayjs/plugin/timezone'
 import updateLocale from 'dayjs/plugin/updateLocale'
 import utc from 'dayjs/plugin/utc'
 import weekOfYear from 'dayjs/plugin/weekOfYear'
+
+import { getUiLocale } from './utils/i18n/runtime'
 
 dayjs.extend(advancedFormat)
 // necessary for parsing custom date formats like 'YYYYMMDD_HHmmss'
@@ -45,6 +49,10 @@ declare module 'dayjs' {
         subtract(value: number, unit?: DayjsManipulateType | DayjsQUnitType): DayjsOriginal
     }
 }
+
+// Localize display strings without changing analytics week boundaries or week numbering.
+dayjs.updateLocale('zh-cn', { weekStart: 0, yearStart: 1 })
+dayjs.locale(getUiLocale() === 'zh-CN' ? 'zh-cn' : 'en')
 
 const now = (): Dayjs => dayjs()
 

@@ -5,6 +5,7 @@ import * as path from 'path'
 import { commonConfig, copyRRWebWorkerFiles, createHashlessEntrypoints, esbuildBuild, isDev } from '@posthog/esbuilder'
 
 import { escapeRegExp } from './bin/quillImports.mjs'
+import { i18nEsbuildPlugin } from './plugins/i18n.mjs'
 
 // `TOOLBAR_PUBLIC_PATH`, when set, overrides the default `publicPath` so the
 // toolbar bundle and its assets can be hosted under a versioned, content-pinned
@@ -218,7 +219,7 @@ export function getToolbarAppBuildConfig(dirname) {
             __POSTHOG_TOOLBAR_PUBLIC_PATH__: JSON.stringify(toolbarPublicPathOverride),
         },
         writeMetaFile: true,
-        extraPlugins: [createToolbarModulePlugin(dirname)],
+        extraPlugins: [createToolbarModulePlugin(dirname), i18nEsbuildPlugin()],
     }
 }
 
@@ -342,7 +343,7 @@ export function getToolbarExtensionBuildConfig(dirname) {
         // Keeps lazily imported code (such as hedgehog mode, reached through lemon-ui) out of panel.js.
         splitting: true,
         chunkNames: 'chunks/[name]-[hash]',
-        extraPlugins: [createToolbarModulePlugin(dirname), watchExtensionPagesPlugin(dirname)],
+        extraPlugins: [createToolbarModulePlugin(dirname), i18nEsbuildPlugin(), watchExtensionPagesPlugin(dirname)],
     }
 }
 
@@ -363,7 +364,7 @@ export function getToolbarExtensionScriptsBuildConfig(dirname) {
         splitting: false,
         // An IIFE inlines every lazy import. The content script never runs hedgehog mode (pixi needs `new Function`,
         // which Manifest V3 forbids), so it stays out of every page it's injected into.
-        extraPlugins: [createToolbarModulePlugin(dirname, [/^@posthog\/hedgehog-mode$/])],
+        extraPlugins: [createToolbarModulePlugin(dirname, [/^@posthog\/hedgehog-mode$/]), i18nEsbuildPlugin()],
     }
 }
 

@@ -1,0 +1,647 @@
+{
+  "total": 41569,
+  "translated": 41569,
+  "modules": {
+    "docs/onboarding/ai-observability": {
+      "messages": 330,
+      "translated": 330
+    },
+    "docs/onboarding/error-tracking": {
+      "messages": 76,
+      "translated": 76
+    },
+    "docs/onboarding/experiments": {
+      "messages": 2,
+      "translated": 2
+    },
+    "docs/onboarding/feature-flags": {
+      "messages": 33,
+      "translated": 33
+    },
+    "docs/onboarding/logs": {
+      "messages": 20,
+      "translated": 20
+    },
+    "docs/onboarding/metrics": {
+      "messages": 2,
+      "translated": 2
+    },
+    "docs/onboarding/product-analytics": {
+      "messages": 249,
+      "translated": 249
+    },
+    "docs/onboarding/session-replay": {
+      "messages": 58,
+      "translated": 58
+    },
+    "docs/onboarding/surveys": {
+      "messages": 15,
+      "translated": 15
+    },
+    "docs/onboarding/web-analytics": {
+      "messages": 12,
+      "translated": 12
+    },
+    "frontend/src/exporter": {
+      "messages": 14,
+      "translated": 14
+    },
+    "frontend/src/index.tsx": {
+      "messages": 3,
+      "translated": 3
+    },
+    "frontend/src/initKea.ts": {
+      "messages": 1,
+      "translated": 1
+    },
+    "frontend/src/layout": {
+      "messages": 1037,
+      "translated": 1037
+    },
+    "frontend/src/lib": {
+      "messages": 3286,
+      "translated": 3286
+    },
+    "frontend/src/models": {
+      "messages": 35,
+      "translated": 35
+    },
+    "frontend/src/products.tsx": {
+      "messages": 143,
+      "translated": 143
+    },
+    "frontend/src/queries": {
+      "messages": 513,
+      "translated": 513
+    },
+    "frontend/src/render-query": {
+      "messages": 2,
+      "translated": 2
+    },
+    "frontend/src/RootErrorBoundary.tsx": {
+      "messages": 4,
+      "translated": 4
+    },
+    "frontend/src/scenes/activity": {
+      "messages": 71,
+      "translated": 71
+    },
+    "frontend/src/scenes/agentic": {
+      "messages": 20,
+      "translated": 20
+    },
+    "frontend/src/scenes/analytics": {
+      "messages": 121,
+      "translated": 121
+    },
+    "frontend/src/scenes/approvals": {
+      "messages": 67,
+      "translated": 67
+    },
+    "frontend/src/scenes/audit-logs": {
+      "messages": 115,
+      "translated": 115
+    },
+    "frontend/src/scenes/AuthenticatedShellFallback.tsx": {
+      "messages": 2,
+      "translated": 2
+    },
+    "frontend/src/scenes/authentication": {
+      "messages": 370,
+      "translated": 370
+    },
+    "frontend/src/scenes/billing": {
+      "messages": 414,
+      "translated": 414
+    },
+    "frontend/src/scenes/code-canvas": {
+      "messages": 4,
+      "translated": 4
+    },
+    "frontend/src/scenes/cohorts": {
+      "messages": 314,
+      "translated": 314
+    },
+    "frontend/src/scenes/coupons": {
+      "messages": 72,
+      "translated": 72
+    },
+    "frontend/src/scenes/dashboard": {
+      "messages": 57,
+      "translated": 57
+    },
+    "frontend/src/scenes/data-management": {
+      "messages": 452,
+      "translated": 452
+    },
+    "frontend/src/scenes/data-pipelines": {
+      "messages": 409,
+      "translated": 409
+    },
+    "frontend/src/scenes/data-warehouse": {
+      "messages": 412,
+      "translated": 412
+    },
+    "frontend/src/scenes/debug": {
+      "messages": 98,
+      "translated": 98
+    },
+    "frontend/src/scenes/experiments": {
+      "messages": 767,
+      "translated": 767
+    },
+    "frontend/src/scenes/exports": {
+      "messages": 16,
+      "translated": 16
+    },
+    "frontend/src/scenes/feature-flags": {
+      "messages": 824,
+      "translated": 824
+    },
+    "frontend/src/scenes/FeatureFlagPermissions.tsx": {
+      "messages": 1,
+      "translated": 1
+    },
+    "frontend/src/scenes/health": {
+      "messages": 130,
+      "translated": 130
+    },
+    "frontend/src/scenes/health-alerts": {
+      "messages": 8,
+      "translated": 8
+    },
+    "frontend/src/scenes/hog-functions": {
+      "messages": 665,
+      "translated": 665
+    },
+    "frontend/src/scenes/insights": {
+      "messages": 207,
+      "translated": 207
+    },
+    "frontend/src/scenes/instance": {
+      "messages": 71,
+      "translated": 71
+    },
+    "frontend/src/scenes/integrations": {
+      "messages": 197,
+      "translated": 197
+    },
+    "frontend/src/scenes/library": {
+      "messages": 10,
+      "translated": 10
+    },
+    "frontend/src/scenes/marketing-analytics": {
+      "messages": 86,
+      "translated": 86
+    },
+    "frontend/src/scenes/max": {
+      "messages": 419,
+      "translated": 419
+    },
+    "frontend/src/scenes/moveToPostHogCloud": {
+      "messages": 17,
+      "translated": 17
+    },
+    "frontend/src/scenes/notebooks": {
+      "messages": 469,
+      "translated": 469
+    },
+    "frontend/src/scenes/oauth": {
+      "messages": 58,
+      "translated": 58
+    },
+    "frontend/src/scenes/onboarding": {
+      "messages": 487,
+      "translated": 487
+    },
+    "frontend/src/scenes/organization": {
+      "messages": 43,
+      "translated": 43
+    },
+    "frontend/src/scenes/organizationLogic.tsx": {
+      "messages": 4,
+      "translated": 4
+    },
+    "frontend/src/scenes/PreflightCheck": {
+      "messages": 17,
+      "translated": 17
+    },
+    "frontend/src/scenes/project": {
+      "messages": 22,
+      "translated": 22
+    },
+    "frontend/src/scenes/project-files": {
+      "messages": 2,
+      "translated": 2
+    },
+    "frontend/src/scenes/project-homepage": {
+      "messages": 230,
+      "translated": 230
+    },
+    "frontend/src/scenes/projectLogic.ts": {
+      "messages": 5,
+      "translated": 5
+    },
+    "frontend/src/scenes/real-time-usage": {
+      "messages": 29,
+      "translated": 29
+    },
+    "frontend/src/scenes/resource-transfer": {
+      "messages": 14,
+      "translated": 14
+    },
+    "frontend/src/scenes/saved-insights": {
+      "messages": 119,
+      "translated": 119
+    },
+    "frontend/src/scenes/sceneLogic.tsx": {
+      "messages": 4,
+      "translated": 4
+    },
+    "frontend/src/scenes/scenes.ts": {
+      "messages": 154,
+      "translated": 154
+    },
+    "frontend/src/scenes/session-recordings": {
+      "messages": 861,
+      "translated": 861
+    },
+    "frontend/src/scenes/sessions": {
+      "messages": 53,
+      "translated": 53
+    },
+    "frontend/src/scenes/settings": {
+      "messages": 2395,
+      "translated": 2395
+    },
+    "frontend/src/scenes/sites": {
+      "messages": 2,
+      "translated": 2
+    },
+    "frontend/src/scenes/startups": {
+      "messages": 96,
+      "translated": 96
+    },
+    "frontend/src/scenes/StripeConfirmInstall": {
+      "messages": 11,
+      "translated": 11
+    },
+    "frontend/src/scenes/surveys": {
+      "messages": 1054,
+      "translated": 1054
+    },
+    "frontend/src/scenes/team-activity": {
+      "messages": 96,
+      "translated": 96
+    },
+    "frontend/src/scenes/teamLogic.tsx": {
+      "messages": 11,
+      "translated": 11
+    },
+    "frontend/src/scenes/terminal": {
+      "messages": 70,
+      "translated": 70
+    },
+    "frontend/src/scenes/themes": {
+      "messages": 9,
+      "translated": 9
+    },
+    "frontend/src/scenes/toolbar-launch": {
+      "messages": 50,
+      "translated": 50
+    },
+    "frontend/src/scenes/tools": {
+      "messages": 3,
+      "translated": 3
+    },
+    "frontend/src/scenes/trends": {
+      "messages": 39,
+      "translated": 39
+    },
+    "frontend/src/scenes/Unsubscribe": {
+      "messages": 2,
+      "translated": 2
+    },
+    "frontend/src/scenes/userLogic.ts": {
+      "messages": 10,
+      "translated": 10
+    },
+    "frontend/src/scenes/web-analytics": {
+      "messages": 821,
+      "translated": 821
+    },
+    "frontend/src/scenes/welcome": {
+      "messages": 29,
+      "translated": 29
+    },
+    "frontend/src/scenes/workload-trust-policy-request": {
+      "messages": 28,
+      "translated": 28
+    },
+    "frontend/src/taxonomy": {
+      "messages": 19,
+      "translated": 19
+    },
+    "frontend/src/test": {
+      "messages": 23,
+      "translated": 23
+    },
+    "frontend/src/toolbar": {
+      "messages": 427,
+      "translated": 427
+    },
+    "packages/quill/packages": {
+      "messages": 86,
+      "translated": 86
+    },
+    "products/actions": {
+      "messages": 168,
+      "translated": 168
+    },
+    "products/agent_transcripts": {
+      "messages": 59,
+      "translated": 59
+    },
+    "products/ai_gateway": {
+      "messages": 60,
+      "translated": 60
+    },
+    "products/ai_observability": {
+      "messages": 2442,
+      "translated": 2442
+    },
+    "products/alerts": {
+      "messages": 484,
+      "translated": 484
+    },
+    "products/alerts_platform": {
+      "messages": 192,
+      "translated": 192
+    },
+    "products/analytics_platform": {
+      "messages": 32,
+      "translated": 32
+    },
+    "products/annotations": {
+      "messages": 56,
+      "translated": 56
+    },
+    "products/apm": {
+      "messages": 132,
+      "translated": 132
+    },
+    "products/autoresearch": {
+      "messages": 451,
+      "translated": 451
+    },
+    "products/billing_alerts": {
+      "messages": 68,
+      "translated": 68
+    },
+    "products/business_intelligence": {
+      "messages": 638,
+      "translated": 638
+    },
+    "products/business_knowledge": {
+      "messages": 329,
+      "translated": 329
+    },
+    "products/canvas": {
+      "messages": 339,
+      "translated": 339
+    },
+    "products/cdp": {
+      "messages": 51,
+      "translated": 51
+    },
+    "products/cohorts": {
+      "messages": 116,
+      "translated": 116
+    },
+    "products/conversations": {
+      "messages": 916,
+      "translated": 916
+    },
+    "products/cross_project_dashboards": {
+      "messages": 85,
+      "translated": 85
+    },
+    "products/customer_analytics": {
+      "messages": 1378,
+      "translated": 1378
+    },
+    "products/dashboards": {
+      "messages": 778,
+      "translated": 778
+    },
+    "products/dashboards_v2": {
+      "messages": 230,
+      "translated": 230
+    },
+    "products/data_catalog": {
+      "messages": 518,
+      "translated": 518
+    },
+    "products/data_modeling": {
+      "messages": 269,
+      "translated": 269
+    },
+    "products/data_quality": {
+      "messages": 220,
+      "translated": 220
+    },
+    "products/data_warehouse": {
+      "messages": 1519,
+      "translated": 1519
+    },
+    "products/early_access_features": {
+      "messages": 113,
+      "translated": 113
+    },
+    "products/endpoints": {
+      "messages": 288,
+      "translated": 288
+    },
+    "products/engineering_analytics": {
+      "messages": 603,
+      "translated": 603
+    },
+    "products/error_tracking": {
+      "messages": 815,
+      "translated": 815
+    },
+    "products/experiments": {
+      "messages": 828,
+      "translated": 828
+    },
+    "products/feature_flags": {
+      "messages": 305,
+      "translated": 305
+    },
+    "products/games": {
+      "messages": 36,
+      "translated": 36
+    },
+    "products/groups": {
+      "messages": 75,
+      "translated": 75
+    },
+    "products/growth": {
+      "messages": 222,
+      "translated": 222
+    },
+    "products/legal_documents": {
+      "messages": 342,
+      "translated": 342
+    },
+    "products/logs": {
+      "messages": 682,
+      "translated": 682
+    },
+    "products/managed_migrations": {
+      "messages": 101,
+      "translated": 101
+    },
+    "products/marketing_analytics": {
+      "messages": 236,
+      "translated": 236
+    },
+    "products/mcp_analytics": {
+      "messages": 738,
+      "translated": 738
+    },
+    "products/mcp_store": {
+      "messages": 421,
+      "translated": 421
+    },
+    "products/metrics": {
+      "messages": 447,
+      "translated": 447
+    },
+    "products/ml_inference": {
+      "messages": 35,
+      "translated": 35
+    },
+    "products/notebooks": {
+      "messages": 517,
+      "translated": 517
+    },
+    "products/persons": {
+      "messages": 154,
+      "translated": 154
+    },
+    "products/posthog_ai": {
+      "messages": 712,
+      "translated": 712
+    },
+    "products/product_analytics": {
+      "messages": 888,
+      "translated": 888
+    },
+    "products/pulse": {
+      "messages": 65,
+      "translated": 65
+    },
+    "products/release": {
+      "messages": 311,
+      "translated": 311
+    },
+    "products/replay": {
+      "messages": 13,
+      "translated": 13
+    },
+    "products/replay_vision": {
+      "messages": 1211,
+      "translated": 1211
+    },
+    "products/revenue_analytics": {
+      "messages": 119,
+      "translated": 119
+    },
+    "products/review_hog": {
+      "messages": 306,
+      "translated": 306
+    },
+    "products/session_replay": {
+      "messages": 13,
+      "translated": 13
+    },
+    "products/signals": {
+      "messages": 2378,
+      "translated": 2378
+    },
+    "products/skills": {
+      "messages": 233,
+      "translated": 233
+    },
+    "products/slack_app": {
+      "messages": 121,
+      "translated": 121
+    },
+    "products/stamphog": {
+      "messages": 174,
+      "translated": 174
+    },
+    "products/streamlit_apps": {
+      "messages": 79,
+      "translated": 79
+    },
+    "products/subscriptions": {
+      "messages": 302,
+      "translated": 302
+    },
+    "products/surveys": {
+      "messages": 77,
+      "translated": 77
+    },
+    "products/tasks": {
+      "messages": 254,
+      "translated": 254
+    },
+    "products/today": {
+      "messages": 213,
+      "translated": 213
+    },
+    "products/tracing": {
+      "messages": 421,
+      "translated": 421
+    },
+    "products/ui_customization": {
+      "messages": 6,
+      "translated": 6
+    },
+    "products/uptime_monitoring": {
+      "messages": 5,
+      "translated": 5
+    },
+    "products/visual_review": {
+      "messages": 351,
+      "translated": 351
+    },
+    "products/warehouse_sources": {
+      "messages": 40,
+      "translated": 40
+    },
+    "products/warehouse_suggestions": {
+      "messages": 122,
+      "translated": 122
+    },
+    "products/web_analytics": {
+      "messages": 1206,
+      "translated": 1206
+    },
+    "products/webmcp": {
+      "messages": 3,
+      "translated": 3
+    },
+    "products/wizard": {
+      "messages": 250,
+      "translated": 250
+    },
+    "products/workflows": {
+      "messages": 3249,
+      "translated": 3249
+    }
+  },
+  "errors": []
+}

@@ -7,6 +7,7 @@ import { defineConfig } from 'vite'
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
 // import { toolbarDenylistPlugin } from './vite-toolbar-plugin'
+import { i18nVitePlugin } from './plugins/i18n.mjs'
 import { htmlGenerationPlugin } from './plugins/vite-html-plugin'
 import { posthogJsPlugin } from './plugins/vite-posthog-js-plugin'
 import { publicAssetsPlugin } from './plugins/vite-public-assets-plugin'
@@ -31,6 +32,7 @@ export default defineConfig(({ mode }) => {
                         injectTo: resolve(__dirname, 'src/index.tsx'),
                     })
                 ),
+            i18nVitePlugin(),
             react(),
             tailwindcss(),
             // We delete and copy the HTML files for development

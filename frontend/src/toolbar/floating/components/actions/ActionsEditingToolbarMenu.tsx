@@ -50,8 +50,7 @@ export const ActionsEditingToolbarMenu = (): JSX.Element => {
             >
                 <ToolbarMenu.Header className="border-b">
                     <h1 className="p-1 font-bold text-sm mb-0">
-                        {selectedActionId === 'new' ? 'New ' : 'Edit '}
-                        action
+                        {selectedActionId === 'new' ? 'New action' : 'Edit action'}
                     </h1>
                 </ToolbarMenu.Header>
                 <ToolbarMenu.Body>
@@ -130,8 +129,7 @@ export const ActionsEditingToolbarMenu = (): JSX.Element => {
                         Cancel
                     </LemonButton>
                     <LemonButton type="primary" htmlType="submit" size="small">
-                        {selectedActionId === 'new' ? 'Create ' : 'Save '}
-                        action
+                        {selectedActionId === 'new' ? 'Create action' : 'Save action'}
                     </LemonButton>
                 </ToolbarMenu.Footer>
             </Form>

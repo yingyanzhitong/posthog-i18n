@@ -1,3 +1,34 @@
+## 中英文定制版
+
+基于 PostHog 上游提交 `c9052c81a32c02ba2548b34a56b79d3924f1c462`，版本 `0.0.1`。此仓库是 PostHog 的公开 fork，保留上游历史及原有许可证；中英文改动位于 `feat/i18n-zh-en` 分支。
+
+管理平台、产品模块和 Toolbar 共用中英文国际化。默认跟随浏览器首选语言：中文地区使用简体中文，其他语言兜底英文；个人设置中可手动切换。词库提取、占位符校验与人工校订说明见 [前端约定](docs/published/handbook/engineering/conventions/frontend-coding.md#中英文界面)。
+
+当前共提取 41,569 条文案，完成一次全量异常扫描与重点语义复核，修正 1,195 条；不代表全量人工审校。18 条法律文案、1 个多义键仍待确认，部分动态标签尚未进入翻译流程。详细变更见 [CHANGELOG](CHANGELOG.md)。
+
+### 构建和本地预览
+
+使用仓库指定的 Node 26 与 pnpm。现有测试后端需与上述上游版本兼容。
+
+```sh
+pnpm install --frozen-lockfile --ignore-scripts --filter @posthog/frontend...
+pnpm quill:build
+pnpm --filter=@posthog/hogvm build
+pnpm --filter=@posthog/frontend build
+pnpm --filter=@posthog/frontend i18n:check
+pnpm --filter=@posthog/frontend i18n:test
+
+POSTHOG_PREVIEW_UPSTREAM=https://your-test-backend.example \
+NODE_EXTRA_CA_CERTS=/absolute/path/to/test-ca.crt \
+pnpm --filter=@posthog/frontend start:preview
+```
+
+打开 `http://localhost:8010/project/1/home`，使用测试后端现有账号登录。代理仅监听本机回环地址，使用 HTTPS 连接后端；页面操作共享后端测试数据。若后端使用公共受信任证书，可省略 `NODE_EXTRA_CA_CERTS`。翻译更新后需重新构建。不要把密码、访问令牌、证书私钥或本机浏览器登录状态提交到仓库。
+
+以下为上游项目说明。
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/posthog-logo-dark.svg">

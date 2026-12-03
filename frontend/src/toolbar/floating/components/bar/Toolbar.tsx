@@ -548,7 +548,7 @@ export function Toolbar(): JSX.Element | null {
                 </ToolbarButton>
                 {isAuthenticated ? (
                     <>
-                        <ToolbarButton menuId="inspect">
+                        <ToolbarButton menuId="inspect" title="Inspect">
                             <IconSearch />
                         </ToolbarButton>
                         {/* When the field notes flag is on, field notes takes the heatmap slot + cursor icon */}
@@ -572,7 +572,7 @@ export function Toolbar(): JSX.Element | null {
                                 <LockableMenuIcon icon={<IconCursorClick />} locked={heatmapGate === 'locked'} />
                             </ToolbarButton>
                         )}
-                        <ToolbarButton menuId="actions">
+                        <ToolbarButton menuId="actions" title="Actions">
                             <IconBolt />
                         </ToolbarButton>
                         <ToolbarButton menuId="flags" title="Feature flags">

@@ -7,12 +7,15 @@ import { createRoot, type Root } from 'react-dom/client'
 
 import { markBootPhase } from 'lib/utils/bootTiming'
 import { applyDeferredAppContext, watchEarlyUserContextReads } from 'lib/utils/deferredAppContext'
+import { getUiLocale } from 'lib/utils/i18n/runtime'
 import { retryBootImport } from 'lib/utils/retryImport'
 
 import { TodayBootFallback } from '~/layout/today/skeleton/TodayBootFallback'
 
 import { RootErrorBoundary } from './RootErrorBoundary'
 import { ChunkLoadErrorBoundary } from './scenes/ChunkLoadErrorBoundary'
+
+document.documentElement.lang = getUiLocale()
 
 markBootPhase('entry', { deferred_app_context: !!window.POSTHOG_APP_CONTEXT_REQUEST })
 watchEarlyUserContextReads()

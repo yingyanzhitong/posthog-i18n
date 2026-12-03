@@ -21,11 +21,12 @@ import { minifySeparately } from '@posthog/esbuilder/minify.mjs'
 
 import { AUTHENTICATED_SHELL, ENTRY } from './bin/bootEntries.mjs'
 import { LOGGED_OUT_SCENES, moduleKey, sceneModules } from './bin/loggedOutScenes.mjs'
-import { quillImportsEsbuildPlugin } from './bin/quillImports.mjs'
+import { quillImportsEsbuildPlugin, quillImportMaps, rewriteQuillImports } from './bin/quillImports.mjs'
 import { writeStableChunks } from './bin/stableChunkNames.mjs'
 import { buildCssGroups } from './bin/stableCss.mjs'
 import { cssPrelude, CSS_SPECIFIER_PREFIX, planCssGroups } from './bin/stableCssPlan.mjs'
 import { removeUnlinkedStylesheets } from './bin/unlinkedStylesheets.mjs'
+import { i18nEsbuildPlugin } from './plugins/i18n.mjs'
 import { zodJitlessEsbuildPlugin } from './plugins/zodJitless.mjs'
 import { finalizeToolbarBuild, getToolbarAppBuildConfig } from './toolbar-config.mjs'
 import { WORKER_ENTRIES } from './workers.config.mjs'
@@ -94,11 +95,15 @@ async function buildWorkers() {
 }
 
 // lib/utils/createWorker.ts loads each worker by its hashed name, so the app bundles need the names at build time.
+const i18nQuillMaps = isDev ? null : quillImportMaps(path.resolve(__dirname, '..'))
 const appBundle = {
     ...workerBundle,
     // Not in the worker bundles, because no worker imports quill. Not in dev, where bundle size does not matter.
     extraPlugins: [
         ...workerBundle.extraPlugins,
+        i18nEsbuildPlugin({
+            transformImports: i18nQuillMaps ? (source) => rewriteQuillImports(source, i18nQuillMaps) : undefined,
+        }),
         ...(isDev ? [] : [quillImportsEsbuildPlugin(path.resolve(__dirname, '..'))]),
     ],
     define: { ...commonConfig.define, __POSTHOG_WORKER_FILES__: JSON.stringify(await buildWorkers()) },
